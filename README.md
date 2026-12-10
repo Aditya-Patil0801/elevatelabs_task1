@@ -1,4 +1,4 @@
-cat << 'EOF' > README.md
+
 # Elevate Labs DevOps Internship - Task 1: CI/CD Pipeline with GitHub Actions
 
 Automated CI/CD pipeline built with **GitHub Actions**, **Node.js**, **Docker**, and **Docker Hub** that tests, builds, and pushes container images whenever changes are pushed to `main`.
@@ -22,4 +22,3 @@ Automated CI/CD pipeline built with **GitHub Actions**, **Node.js**, **Docker**,
 ### Screenshots
 - GitHub Actions Run: `screenshots/` (successful `test-and-build` run)
 - Docker Hub Tags: `screenshots/` (`latest` and commit SHA tags listed)
-EOF

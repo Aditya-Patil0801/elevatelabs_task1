@@ -1,5 +1,5 @@
 
-# Elevate Labs DevOps Internship - Task 1: CI/CD Pipeline with GitHub Actions
+# Elevate Labs - Task 1: CI/CD Pipeline with GitHub Actions
 
 Automated CI/CD pipeline built with **GitHub Actions**, **Node.js**, **Docker**, and **Docker Hub** that tests, builds, and pushes container images whenever changes are pushed to `main`.
 
